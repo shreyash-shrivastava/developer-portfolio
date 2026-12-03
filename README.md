@@ -1,11 +1,11 @@
 
-# [Your Full Name] — Developer Portfolio
+Shreyash Shrivastava — Developer Portfolio
 
 > B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
 ---
 
-## Repository Index
+Repository Index
 
 | Repository | Description | Tech Stack | Status |
 
@@ -20,8 +20,7 @@ Git, Python, Bash | Active |
 |
 
 ---
-
-## Current Skills
+ Current Skills
 
 Python [█████░░░░░] 50%
 
@@ -31,11 +30,11 @@ Git / GitHub [█████░░░░░] 50%
 
 ---
 
-## Learning Roadmap
+Learning Roadmap
 
 See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
 
-## Progress Tracker
+Progress Tracker
 
 See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
 
